@@ -1,0 +1,23 @@
+Processed 20 emails; 6 flagged for review.
+Output: /mnt/data/email-triage-demo/results.csv
+sender: 20/20 correct
+company: 20/20 correct
+request_type: 19/20 correct
+  16.eml: expected Billing; got Other
+urgency: 19/20 correct
+  15.eml: expected High; got Normal
+All four fields correct: 18/20
+Review flags: 6/20
+test_ambiguous (test_triage.TriageTests.test_ambiguous) ... ok
+test_count (test_triage.TriageTests.test_count) ... ok
+test_csv_safety (test_triage.TriageTests.test_csv_safety) ... ok
+test_duplicate (test_triage.TriageTests.test_duplicate) ... ok
+test_injection (test_triage.TriageTests.test_injection) ... ok
+test_negated_urgency (test_triage.TriageTests.test_negated_urgency) ... ok
+test_normal (test_triage.TriageTests.test_normal) ... ok
+test_unknown (test_triage.TriageTests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.017s
+
+OK

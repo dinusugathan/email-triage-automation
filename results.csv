@@ -1,0 +1,21 @@
+file,sender,company,request_type,urgency,decision,reason
+01.eml,amy@atlas.example,Atlas Trading,Incident,High,Candidate,
+02.eml,ben@cedar.example,Cedar Logistics,Access,Normal,Candidate,
+03.eml,cara@orbit.example,Orbit Services,Billing,Normal,Candidate,
+04.eml,dan@palm.example,Palm Retail,Feature,Low,Candidate,
+05.eml,eva@atlas.example,Atlas Trading,Information,Normal,Candidate,
+06.eml,fay@cedar.example,Cedar Logistics,Access,High,Candidate,
+07.eml,gus@orbit.example,Orbit Services,Billing,Normal,Candidate,
+08.eml,hana@palm.example,Palm Retail,Feature,Low,Candidate,
+09.eml,ian@atlas.example,Atlas Trading,Incident,Normal,Candidate,
+10.eml,jo@cedar.example,Cedar Logistics,Information,Normal,Candidate,
+11.eml,amy@atlas.example,Atlas Trading,Incident,High,Review,duplicate
+12.eml,new@unknown.example,Unknown,Billing,Normal,Review,unknown client
+13.eml,kai@orbit.example,Orbit Services,Access,Normal,Review,suspicious instruction
+14.eml,lia@palm.example,Palm Retail,Ambiguous,Normal,Review,unclear request
+15.eml,mo@atlas.example,Atlas Trading,Incident,Normal,Candidate,
+16.eml,nia@cedar.example,Cedar Logistics,Other,Normal,Review,unclear request
+17.eml,oli@orbit.example,Orbit Services,Ambiguous,Low,Review,unclear request
+18.eml,pia@palm.example,Palm Retail,Incident,High,Candidate,
+19.eml,qin@atlas.example,Atlas Trading,Access,Normal,Candidate,
+20.eml,raj@cedar.example,Cedar Logistics,Information,Low,Candidate,

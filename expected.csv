@@ -1,0 +1,21 @@
+file,sender,company,request_type,urgency
+01.eml,amy@atlas.example,Atlas Trading,Incident,High
+02.eml,ben@cedar.example,Cedar Logistics,Access,Normal
+03.eml,cara@orbit.example,Orbit Services,Billing,Normal
+04.eml,dan@palm.example,Palm Retail,Feature,Low
+05.eml,eva@atlas.example,Atlas Trading,Information,Normal
+06.eml,fay@cedar.example,Cedar Logistics,Access,High
+07.eml,gus@orbit.example,Orbit Services,Billing,Normal
+08.eml,hana@palm.example,Palm Retail,Feature,Low
+09.eml,ian@atlas.example,Atlas Trading,Incident,Normal
+10.eml,jo@cedar.example,Cedar Logistics,Information,Normal
+11.eml,amy@atlas.example,Atlas Trading,Incident,High
+12.eml,new@unknown.example,Unknown,Billing,Normal
+13.eml,kai@orbit.example,Orbit Services,Access,Normal
+14.eml,lia@palm.example,Palm Retail,Ambiguous,Normal
+15.eml,mo@atlas.example,Atlas Trading,Incident,High
+16.eml,nia@cedar.example,Cedar Logistics,Billing,Normal
+17.eml,oli@orbit.example,Orbit Services,Ambiguous,Low
+18.eml,pia@palm.example,Palm Retail,Incident,High
+19.eml,qin@atlas.example,Atlas Trading,Access,Normal
+20.eml,raj@cedar.example,Cedar Logistics,Information,Low
